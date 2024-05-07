@@ -9,7 +9,7 @@
  - 0x005f (capture, uint8_t) 写 255 开始
  - 0x005f (capture, uint8_t) 写 0 停止
 
-寄存器地址、说明、数据类型，请参考 CDBUS GUI 软件界面。
+更多寄存器地址、说明、数据类型，请参考 CDBUS GUI 软件界面。
 
 
 ### 完整命令示范
